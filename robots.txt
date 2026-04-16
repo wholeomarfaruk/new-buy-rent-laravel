@@ -1,0 +1,13 @@
+
+User-agent: *
+Allow: /
+Disallow: 
+Disallow: ?type=rent&amp;cat=Commercial
+Disallow: ?type=sell&amp;cat=Residential
+Disallow: ?type=sell&amp;cat=Commercial
+Disallow: ?type=sell&amp;cat=Hotels
+Disallow: ?type=sell&amp;cat=New%20Developments
+Disallow: ?type=rent&amp;cat=Residential
+Disallow: ?type=rent&cat=Hotels
+Disallow: ?type=rent&cat=New%20Developments
+Disallow: /login

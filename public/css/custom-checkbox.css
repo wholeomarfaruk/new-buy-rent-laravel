@@ -1,0 +1,23 @@
+input[type="checkbox"].custom-orange:checked {
+    background-color: #f97316; /* Tailwind orange-500 */
+    border-color: #f97316;
+}
+
+input[type="checkbox"].custom-orange {
+    appearance: none;
+    -webkit-appearance: none;
+    height: 1rem;
+    width: 1rem;
+    border: 1.5px solid #d1d5db; /* gray-300 */
+    border-radius: 0.25rem;
+    background-color: #f3f4f6; /* gray-100 */
+    display: grid;
+    place-content: center;
+    position: relative;
+}
+
+input[type="checkbox"].custom-orange:checked::before {
+    content: '✔';
+    font-size: 0.75rem;
+    color: white;
+}

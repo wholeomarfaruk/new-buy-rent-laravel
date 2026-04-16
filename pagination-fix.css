@@ -1,0 +1,15 @@
+/* Add this CSS to your main CSS file or create a new one */
+.pagination-container {
+    gap: 2rem; /* Adds space between the two child divs */
+}
+
+/* Alternative approach using margin */
+.pagination-container > div:first-child {
+    margin-right: 2rem;
+}
+
+/* For RTL support */
+.pagination-container[dir="rtl"] > div:first-child {
+    margin-right: 0;
+    margin-left: 2rem;
+}
