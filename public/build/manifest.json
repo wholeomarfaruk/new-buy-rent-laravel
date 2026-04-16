@@ -1,0 +1,51 @@
+{
+  "_index-BOeqtr82.js": {
+    "file": "assets/index-BOeqtr82.js",
+    "name": "index"
+  },
+  "resources/css/admin.css": {
+    "file": "assets/admin-D1BwjbxA.css",
+    "src": "resources/css/admin.css",
+    "isEntry": true
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-Dstba9GY.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/css/custom.css": {
+    "file": "assets/custom-B1nkytQK.css",
+    "src": "resources/css/custom.css",
+    "isEntry": true
+  },
+  "resources/js/admin.js": {
+    "file": "assets/admin-hDLiX0ig.js",
+    "name": "admin",
+    "src": "resources/js/admin.js",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BqM2mB9L.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "_index-BOeqtr82.js"
+    ]
+  },
+  "resources/js/bootstrap.js": {
+    "file": "assets/bootstrap-g9c-gDrE.js",
+    "name": "bootstrap",
+    "src": "resources/js/bootstrap.js",
+    "isEntry": true,
+    "imports": [
+      "_index-BOeqtr82.js"
+    ]
+  },
+  "resources/js/swiper.js": {
+    "file": "assets/swiper-rcpr46zr.js",
+    "name": "swiper",
+    "src": "resources/js/swiper.js",
+    "isEntry": true
+  }
+}
